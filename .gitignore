@@ -1,0 +1,79 @@
+# ==============================================================================
+# Digital System Design (DSD) Laboratory - .gitignore
+# Ignores temporary OS, editor, and heavy EDA build/cache artifacts while
+# keeping Verilog/VHDL source code, testbenches, waveforms, evidence, and reports.
+# ==============================================================================
+
+# --- Operating System ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# --- Editors & IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# --- Xilinx / AMD Vivado build & temporary files ---
+*.jou
+*.str
+*.pb
+*.dcp
+*.wdb
+*.wcfg~
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/
+webtalk*.log
+vivado*.log
+vivado*.jou
+
+# --- Intel / Altera Quartus build & temporary files ---
+db/
+incremental_db/
+simulation/modelsim/
+output_files/*.sof
+output_files/*.pof
+output_files/*.jdi
+output_files/*.smsg
+output_files/*.done
+output_files/*.qws
+*.qws
+*.qdf
+*.cmp
+*.ppf
+*.bsf
+*.bak
+hc_output/
+greybox_tmp/
+
+# --- ModelSim / QuestaSim temporary files ---
+work/
+transcript
+vsim.wlf
+modelsim.ini
+*.mti
+*.mpf
+
+# --- Icarus Verilog / Verilator compiled binaries ---
+*.vvp
+*.out
+obj_dir/
+
+# --- Keep required lab outputs inside simulation/ ---
+!**/simulation/*.vcd
+!**/simulation/*.log
+!**/simulation/*.txt
+!**/simulation/*.wlf
+!**/simulation/*.gtkw
